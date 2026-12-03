@@ -63,7 +63,7 @@ services:
       - "${AUTH_SERVER_PORT}:${AUTH_SERVER_PORT}"
 
     env_file:
-      - ./.env
+      - .env.test
 
     networks:
       - app-network
@@ -98,7 +98,7 @@ services:
       - "${PAYMENT_SERVICE_PORT}:${PAYMENT_SERVICE_PORT}"
 
     env_file:
-      - ./.env
+      - .env.test
 
     networks:
       - app-network
